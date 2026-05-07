@@ -1,0 +1,35 @@
+# --- Compilación y Binarios ---
+build/
+bin/
+obj/
+
+*.exe
+*.o
+*.obj
+*.a
+*.dll
+
+# --- CMake ---
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Makefile
+
+# --- Archivos de Datos (Generados en ejecución) ---
+resources/data/properties_list.dat
+resources/data/free_registers.aux
+resources/data/deleted_properties_*.xyz
+
+# --- IDEs y Herramientas ---
+.vscode/
+.idea/
+.history/
+
+# --- Logs y temporales ---
+*.log
+*.tmp
+
+# --- Sistema Operativo ---
+.DS_Store
+Thumbs.db
